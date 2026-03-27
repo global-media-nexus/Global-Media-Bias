@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Global Media Flow — cross-country media sentiment visualization" />
+    <title>Home · Global Media Flow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="page-static page-home">
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul class="site-nav-links">
+        <li><a href="./index.html" aria-current="page">Home</a></li>
+        <li><a href="./map.html">Map</a></li>
+        <li><a href="./methodology.html">Methodology</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <main class="demo-main demo-home">
+      <section class="demo-home-hero">
+        <div class="demo-container">
+          <div class="demo-home-hero-inner">
+            <h1>The <span>War of Ideas</span> in Global Media</h1>
+            <p>
+              The first systematic analysis of cross-country news coverage. We leverage a corpus
+              of 1.4 billion articles across 176 countries to map the geopolitical media landscape
+              and ideological alliances.
+            </p>
+            <div class="demo-cta-row">
+              <a class="demo-btn demo-btn-primary" href="./methodology.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6zM15 3v3h3M9 10h6M9 14h6M9 18h4"/></svg>
+                <span>Read Paper</span>
+              </a>
+              <a class="demo-btn demo-btn-primary" href="./methodology.html">
+                <span>Learn Methodology</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </a>
+              <a class="demo-btn demo-btn-primary" href="./map.html">
+                <span>Media Flow Map</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="demo-worldmap-bg" aria-hidden="true">
+          <img
+            class="demo-worldmap-img"
+            src="./assets/world-map.svg"
+            alt=""
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+      </section>
+
+      <section class="demo-metrics-strip" aria-label="Project scale">
+        <div class="demo-container demo-metrics-grid">
+          <article>
+            <strong>1.4B+</strong>
+            <span>News Articles</span>
+          </article>
+          <article>
+            <strong>55K+</strong>
+            <span>Media Sources</span>
+          </article>
+          <article>
+            <strong>176</strong>
+            <span>Countries</span>
+          </article>
+          <article>
+            <strong>14K+</strong>
+            <span>Country Pairs</span>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer site-footer--compact" aria-label="Site footer">
+      <div class="demo-container site-footer-inner">
+        <div class="site-footer-top">
+          <section class="site-footer-col site-footer-contact">
+            <h4>Contact</h4>
+            <a class="site-footer-mail" href="mailto:research@global-media.edu">research@global-media.edu</a>
+          </section>
+        </div>
+        <div class="site-footer-bottom">
+          <p>© 2024 Global Media Bias Research Group. Supported by HKBU, MIT, and HKUST.</p>
+          <div class="site-footer-policy">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/nav-only.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive map of cross-country media sentiment flows — multi-select countries, colored arcs, optional data table"
+    />
+    <title>Map · Media sentiment flows</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="page-map">
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul class="site-nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./map.html" aria-current="page">Map</a></li>
+        <li><a href="./methodology.html">Methodology</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Shell DOM 由 /src/main.js 的 buildShell() 注入；地图页「侧栏顶标题 + 右侧全屏地图」由 style.css 中 .page-map #app 网格 + .layout{display:contents} 实现，勿改 id="map" -->
+    <div id="app" data-map-page="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

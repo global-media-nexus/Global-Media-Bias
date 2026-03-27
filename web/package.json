@@ -1,0 +1,19 @@
+{
+  "name": "country-media-flow-viz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/sync-data.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/sync-data.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sync-data": "node scripts/sync-data.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "^4.7.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
