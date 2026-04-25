@@ -16,8 +16,8 @@
     <nav class="site-nav" aria-label="Main navigation">
       <ul class="site-nav-links">
         <li><a href="./index.html">Home</a></li>
-        <li><a href="./map.html">Map</a></li>
         <li><a href="./methodology.html" aria-current="page">Methodology</a></li>
+        <li><a href="./map.html">Map</a></li>
         <li><a href="./contact.html">Contact</a></li>
       </ul>
     </nav>
@@ -27,12 +27,13 @@
           <div class="demo-kicker">Advanced Framework</div>
           <h1>Decoding Global Media Flows</h1>
           <p>
-            Our research framework establishes a comprehensive bridge between high-frequency
-            news metadata and regime-level institutional metrics. By synthesizing signals from
-            over a billion articles, we reveal systemic structures that govern cross-border perception.
+            The project turns high-frequency news metadata into country-to-country measures of
+            attention, reporting tone, and narrative alignment. Each view starts from article-level
+            GDELT GKG signals and aggregates them into a comparative map of how national media
+            portray other countries over time.
           </p>
           <div class="demo-cta-row demo-cta-center">
-            <a class="demo-btn demo-btn-primary" href="./index.html">Read Paper</a>
+            <a class="demo-btn demo-btn-primary" href="./map.html">Explore the Map</a>
             <a class="demo-btn demo-btn-ghost" href="./contact.html">Contact</a>
           </div>
         </div>
@@ -42,24 +43,25 @@
         <div class="demo-container">
           <h2>Data Source &amp; Scale</h2>
           <p class="demo-lead">
-            Leveraging GDELT GKG 2.0, our platform processes high-velocity and multilingual
-            news flows to capture dynamic global narratives across countries and regions.
+            We use GDELT GKG 2.0 metadata to observe multilingual news at scale. Records are
+            grouped by reporting country, reported country, and month so that volume and sentiment
+            can be compared across the same bilateral units.
           </p>
           <div class="demo-card-grid demo-col-3">
             <article class="demo-card">
               <div class="demo-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h8"/></svg></div>
               <h3>GDELT GKG 2.0</h3>
-              <p>Real-time metadata with theme and sentiment tagging at article level.</p>
+              <p>Article-level metadata provides country mentions, themes, source context, and tone signals.</p>
             </article>
             <article class="demo-card">
               <div class="demo-icon"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM15 3v3h3M9 10h6M9 14h6M9 18h4"/></svg></div>
               <h3>1.4 Billion Articles</h3>
-              <p>A massive longitudinal corpus supporting robust inference about global media shifts.</p>
+              <p>A longitudinal corpus supports comparisons across reporting periods instead of isolated snapshots.</p>
             </article>
             <article class="demo-card">
               <div class="demo-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg></div>
               <h3>Global Coverage</h3>
-              <p>Coverage spans 55K+ outlets and 176 countries for broad global representation.</p>
+              <p>Coverage spans 55K+ outlets and 176 countries, enabling broad cross-national comparison.</p>
             </article>
           </div>
         </div>
@@ -69,23 +71,24 @@
         <div class="demo-container">
           <h2>Network Construction</h2>
           <p class="demo-lead">
-            We identify source countries and target countries to build bilateral information
-            chains, then aggregate link strength and tone into an analyzable media flow network.
+            We construct directed links from a source country to a reported country. Link strength
+            is represented by article count, while link color reflects the average tone associated
+            with that bilateral reporting relationship.
           </p>
           <div class="demo-card-grid demo-col-2">
             <article class="demo-card demo-card-white">
               <div class="demo-icon demo-icon-dark"><svg viewBox="0 0 24 24"><path d="M3 6l9-3 9 3-9 3-9-3zm0 6l9 3 9-3M3 18l9 3 9-3"/></svg></div>
               <h3>Source Identification</h3>
-              <p>Origins are cross-validated with outlet metadata and domain cues for stable assignment.</p>
+              <p>Reporting origins are normalized to country codes using outlet and domain-level metadata.</p>
             </article>
             <article class="demo-card demo-card-white">
               <div class="demo-icon demo-icon-dark"><svg viewBox="0 0 24 24"><path d="M4 12h5l2-4 2 8 2-4h5"/></svg></div>
               <h3>Target Identification</h3>
-              <p>Target-country mentions are detected and normalized into reliable cross-country links.</p>
+              <p>Reported countries are extracted from country mentions and aggregated into bilateral links.</p>
             </article>
           </div>
           <div class="demo-highlight">
-            <p>"We transform fragmented media signals into a coherent global perception network."</p>
+            <p>"Each link asks a simple question: who is reporting about whom, how often, and with what tone?"</p>
             <strong>14,379 Bilateral Chains</strong>
           </div>
         </div>
@@ -95,22 +98,23 @@
         <div class="demo-container">
           <h2>Media Alliance Network</h2>
           <p class="demo-lead">
-            Beyond bilateral links, we estimate third-country alignment by comparing how countries
-            describe common targets, revealing latent narrative coalitions and ideological blocs.
+            Beyond direct links, we compare how different source countries describe the same targets.
+            Similar tone patterns toward common third countries can indicate shared narrative positions
+            or persistent differences in geopolitical framing.
           </p>
           <div class="demo-card-grid demo-col-2">
             <article class="demo-media-item">
               <div class="demo-icon"><svg viewBox="0 0 24 24"><path d="M4 12h6l2-3 2 6 2-3h4"/></svg></div>
               <div>
                 <h3>Third-Country Alignment</h3>
-                <p>Similarity in tone toward common targets uncovers shared agenda structures.</p>
+                <p>Sources are compared by their tone toward common targets, not only by direct interaction.</p>
               </div>
             </article>
             <article class="demo-media-item">
               <div class="demo-icon"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16M7 4v16M17 4v16"/></svg></div>
               <div>
                 <h3>Granular Alliance Blocs</h3>
-                <p>Clustered alignments map nuanced blocs across regions and political systems.</p>
+                <p>Clustered similarities help reveal narrative groupings across regions and political systems.</p>
               </div>
             </article>
           </div>
@@ -121,17 +125,17 @@
         <div class="demo-container">
           <h2>Analysis of Slant &amp; Topic</h2>
           <p class="demo-lead">
-            We separate emotional polarity from topic emphasis to detect how media shape selective
-            realities through both tone and issue framing.
+            The map currently emphasizes reporting tone and volume. Topic-level analysis can extend
+            the same framework by asking which issues are selected when one country covers another.
           </p>
           <div class="demo-card-grid demo-col-2">
             <article class="demo-card demo-card-white">
               <h3>Reporting Tone</h3>
-              <p>Measures positive-versus-negative balance and tracks sentiment asymmetry over time.</p>
+              <p>Mean Tone summarizes whether coverage trends more negative, neutral, or positive.</p>
             </article>
             <article class="demo-card demo-card-white">
               <h3>Topic Selection</h3>
-              <p>Identifies issue prioritization patterns that support divergent geopolitical narratives.</p>
+              <p>Theme metadata can identify which issues dominate each bilateral reporting relationship.</p>
             </article>
           </div>
         </div>
@@ -141,23 +145,24 @@
         <div class="demo-container">
           <h2>Determinants of Media Slant</h2>
           <p class="demo-lead">
-            A gravity-style analytical framework evaluates how institutions, information control,
-            and domestic pressure shape cross-border reporting bias.
+            The bilateral network can be paired with institutional, geographic, and domestic indicators
+            to study why tone differs across country pairs. These factors are interpreted as correlates
+            of reporting slant, not automatic proof of causality.
           </p>
           <div class="demo-card-grid demo-col-3">
             <article class="demo-card demo-factor">
               <h3>Institutional Distance</h3>
-              <p>Regime divergence predicts persistent tone asymmetry and selective emphasis.</p>
+              <p>Differences in political institutions may coincide with persistent tone asymmetry.</p>
               <span>Primary Driver</span>
             </article>
             <article class="demo-card demo-factor">
               <h3>Information Control</h3>
-              <p>Media-control environments can amplify strategic narrative divergence.</p>
+              <p>Media-control environments can shape how strongly external narratives diverge.</p>
               <span>Key Mechanism</span>
             </article>
             <article class="demo-card demo-factor">
               <h3>Domestic Distress</h3>
-              <p>Internal pressure often coincides with stronger external narrative polarization.</p>
+              <p>Domestic pressure may affect when external coverage becomes more polarized.</p>
               <span>Contextual Factor</span>
             </article>
           </div>

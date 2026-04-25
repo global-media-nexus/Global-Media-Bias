@@ -311,6 +311,9 @@ async function main() {
 
   const byKey = new Map(dataset.countries.map((c) => [c.iso3, c]));
   const selected = new Set();
+  ['CHN', 'USA', 'RUS'].forEach((iso3) => {
+    if (byKey.has(iso3)) selected.add(iso3);
+  });
 
   /** 当前已选月份（必选） */
   let activePeriod = { year: 0, month: 0 };
